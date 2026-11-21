@@ -1,6 +1,6 @@
 # AlarmeMyfox
 
-Plugin Jeedom pour les centrales d'alarme **Myfox / Somfy** (Evology Zen, Home Control 2...).
+Plugin Jeedom pour les centrales d'alarme **Myfox** (Evology Zen, Home Control 2...).
 
 Somfy a annoncé l'arrêt des serveurs Myfox. Sans eux, l'application officielle, le site web et l'API
 Myfox ne fonctionnent plus — et donc plus aucun pilotage à distance ni depuis Jeedom. Ce plugin
