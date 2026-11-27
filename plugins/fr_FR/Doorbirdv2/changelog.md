@@ -4,6 +4,11 @@ Vous trouverez ci-dessous les notes, les ajouts et les correctifs de chaque vers
 
 Remarque : en cas de mise à jour non listée ici, c’est que celle-ci ne comporte que des changements mineurs du type documentation ou corrections de bugs mineurs.
 
+mise à jour le 27/11/2026
+===
+- Modification du flux des images mov et appel, impossible de voir le lien direct de l'image sur jeedom sans compte et mot de passe.
+- Maintenant on peux voir la vidéo de l'interphone de l'extérieur sans reverse proxy sur l'interphone.
+   
 mise à jour le 26/10/2026
 ===
 - Bug fix sur la configuration de l'équipement
